@@ -1,6 +1,6 @@
 # Dev Hideout
 
-Portfólio local de Diego Sampaio, feito com Next.js, TypeScript e Tailwind CSS.
+Portfólio de Diego Sampaio, desenvolvido com Next.js, React, TypeScript e Tailwind CSS. A interface oferece conteúdo em português e inglês, com a preferência de idioma salva no navegador.
 
 ## Executar
 
@@ -20,13 +20,18 @@ npm run build
 
 ## Conteúdo desta etapa
 
-- Home responsiva com arte provisória do quarto separada do conteúdo HTML.
-- Alternância PT/EN na home e nos cases, com preferência salva no navegador.
-- Cases em `/missoes/admin-school`, `/missoes/api-check-in` e `/missoes/knowledge-academy`.
-- Textos dos cases baseados nos READMEs públicos de [adminSchool](https://github.com/diegosmp/adminSchool), [adminSchoolFront](https://github.com/diegosmp/adminSchoolFront), [api-solid](https://github.com/diegosmp/api-solid) e [knowledgeacademylp](https://github.com/diegosmp/knowledgeacademylp).
+- Home responsiva com conteúdo acessível em HTML e arte do quarto em `public/hideout-room.png`.
+- Chave PT/EN que traduz a navegação, a home e os cases; a preferência fica salva no navegador.
+- Cases estáticos em `/missoes/admin-school`, `/missoes/api-check-in` e `/missoes/knowledge-academy`.
+- Descrições dos projetos baseadas nos READMEs públicos de [adminSchool](https://github.com/diegosmp/adminSchool), [adminSchoolFront](https://github.com/diegosmp/adminSchoolFront), [api-solid](https://github.com/diegosmp/api-solid) e [knowledgeacademylp](https://github.com/diegosmp/knowledgeacademylp).
+- Download do currículo disponível na home em português e inglês. O PDF está em `public/Curriculo_Diego_Sampaio_Jump.pdf`.
+
+## Publicação
+
+O projeto ainda não foi publicado. O comando `npm run start` inicia localmente o build de produção depois de `npm run build`.
 
 ## Pendente
 
-- Adicionar a versão pública do PDF do currículo e então trocar o aviso por um botão de download.
 - Revisar o texto e a arte provisória com Diego.
-- Three.js, áudio e publicação ficaram fora desta etapa.
+- Three.js e áudio permanecem fora do escopo implementado.
+- Publicar o site quando houver autorização para essa etapa.
