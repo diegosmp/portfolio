@@ -27,7 +27,7 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
         {children}
         <footer className="site-footer container">
           <span>DEV HIDEOUT <span aria-hidden="true">✳</span> FORTALEZA, CE</span>
-          <span>{en ? "Made by Diego Sampaio" : "Feito por Diego Sampaio"}</span>
+          <span>{en ? "Made by Diêgo Sampaio" : "Feito por Diêgo Sampaio"}</span>
         </footer>
       </div>
     </>

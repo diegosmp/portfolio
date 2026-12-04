@@ -37,7 +37,7 @@ const copy = {
     aboutMe: "About me",
     resume: "Resume PDF",
     resumeFile: "Curriculo_Diego_Sampaio_Jump.pdf",
-    download: "Download résumé",
+    download: "Download resume",
     roomAlt: "Illustration of a developer's room with an amber-lit desk and a window overlooking Fortaleza's coast in coral and magenta tones",
     availableMissions: "03 MISSIONS AVAILABLE",
     selectMission: "SELECT A MISSION",
@@ -62,7 +62,7 @@ export default function Home() {
       <section className="hero container" aria-labelledby="hero-title">
         <div className="hero-copy">
           <p className="eyebrow"><span className="pulse" aria-hidden="true" /> {t.eyebrow}</p>
-          <h1 id="hero-title">Diego <em>Sampaio.</em></h1>
+          <h1 id="hero-title">Diêgo <em>Sampaio.</em></h1>
           <p className="hero-role">{t.role}</p>
           <p className="hero-focus">{t.focus}</p>
           <div className="hero-actions">

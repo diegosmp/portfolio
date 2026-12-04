@@ -4,7 +4,7 @@ import { SiteChrome } from "./site-chrome";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Dev Hideout | Diego Sampaio",
+  title: "Dev Hideout | Diêgo Sampaio",
   description: "Portfólio de Diego Sampaio, Desenvolvedor Full Stack Pleno com foco em back-end."
 };
 
