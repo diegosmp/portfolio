@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { missions } from "@/lib/missions";
 import { useLanguage } from "./language-provider";
+import { Analytics } from "@vercel/analytics/next"
 
 const copy = {
   pt: {
@@ -101,6 +102,7 @@ export default function Home() {
         <div><p className="eyebrow">{t.nextConversation}</p><h2 id="contact-title">{t.buildTogetherOne}<br/><em>{t.buildTogetherTwo}</em></h2></div>
         <div className="contact-links"><a href="https://github.com/diegosmp" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/diegosmp/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div>
       </section>
+      <Analytics/>
     </main>
   );
 }
