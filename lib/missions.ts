@@ -8,6 +8,7 @@ export type Mission = {
   detail: string;
   confirmed: string[];
   stack: string[];
+  demoUrl?: string;
   repositories: { label: string; href: string }[];
   en: {
     title: string;
@@ -125,6 +126,7 @@ export const missions: Mission[] = [
       "Agendamento demonstrativo sem coleta de dados. Um link configurável pode abrir o WhatsApp, sem enviar mensagens."
     ],
     stack: ["React", "TypeScript", "Vite", "CSS", "SVG"],
+    demoUrl: "https://ambar-diegosmp.vercel.app/",
     repositories: [{ label: "Repositório no GitHub", href: "https://github.com/diegosmp/lp-odontologia" }],
     en: {
       title: "Âmbar Odontologia",
