@@ -22,7 +22,8 @@ npm run build
 
 - Home responsiva com conteúdo acessível em HTML e arte do quarto em `public/hideout-room.png`.
 - Chave PT/EN que traduz a navegação, a home e os cases; a preferência fica salva no navegador.
-- Cases estáticos em `/missoes/admin-school`, `/missoes/api-check-in` e `/missoes/knowledge-academy`.
+- Cases estáticos em `/missoes/admin-school`, `/missoes/api-check-in`, `/missoes/knowledge-academy` e `/missoes/ambar-odontologia`.
+- Âmbar Odontologia: [landing page conceitual](https://github.com/diegosmp/lp-odontologia) com catálogo e agendamento demonstrativo.
 - Descrições dos projetos baseadas nos READMEs públicos de [adminSchool](https://github.com/diegosmp/adminSchool), [adminSchoolFront](https://github.com/diegosmp/adminSchoolFront), [api-solid](https://github.com/diegosmp/api-solid) e [knowledgeacademylp](https://github.com/diegosmp/knowledgeacademylp).
 - Download do currículo disponível na home em português e inglês. O PDF está em `public/Curriculo_Diego_Sampaio_Jump.pdf`.
 

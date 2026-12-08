@@ -110,5 +110,34 @@ export const missions: Mission[] = [
       ],
       repositoryLabels: ["Repository on GitHub"]
     }
+  },
+  {
+    slug: "ambar-odontologia",
+    number: "04",
+    title: "Âmbar Odontologia",
+    category: "Landing page",
+    status: "Projeto conceitual",
+    summary: "Landing page para uma clínica fictícia, com catálogo de tratamentos e uma demonstração de agendamento.",
+    detail: "A Âmbar adapta a linguagem editorial da landing page Pausa ao contexto odontológico. O catálogo facilita a descoberta de tratamentos, e a seção da primeira consulta apresenta três etapas: conversa, avaliação e próximos passos.",
+    confirmed: [
+      "Catálogo filtrável por Prevenção, Estética e Ortodontia, com painéis de detalhes.",
+      "Interface responsiva, ilustrações em SVG e suporte a movimento reduzido.",
+      "Agendamento demonstrativo sem coleta de dados. Um link configurável pode abrir o WhatsApp, sem enviar mensagens."
+    ],
+    stack: ["React", "TypeScript", "Vite", "CSS", "SVG"],
+    repositories: [{ label: "Repositório no GitHub", href: "https://github.com/diegosmp/lp-odontologia" }],
+    en: {
+      title: "Âmbar Odontologia",
+      category: "Landing page",
+      status: "Concept project",
+      summary: "A landing page for a fictional dental clinic, with a filterable treatment catalog and a booking demo.",
+      detail: "Âmbar adapts the editorial style of the Pausa landing page to a dental clinic. Visitors can explore treatments and see what a first visit looks like in three steps: conversation, evaluation, and next steps.",
+      confirmed: [
+        "Treatments can be filtered by Prevention, Aesthetics, and Orthodontics, with detail dialogs.",
+        "Responsive interface, SVG illustrations, and support for reduced motion.",
+        "The booking demo does not collect data. An optional link opens WhatsApp without sending messages."
+      ],
+      repositoryLabels: ["Repository on GitHub"]
+    }
   }
 ];
